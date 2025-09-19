@@ -1,0 +1,6 @@
+### docker run --name some-nginx -d -p 8080:80 nginx ###
+services:
+  web:
+    image: nginx
+    ports: 
+      - "8080:80"
